@@ -1,0 +1,2 @@
+# pyinstaller_ai
+使用AI自动生成pyinstaller所需内容，并且全自动调试与问题修复
